@@ -25,7 +25,7 @@
     "eslint-plugin-n": "^15.7.0",
     "eslint-plugin-promise": "^6.1.1",
     "node-html-parser": "^6.1.5",
-    "rollup": "^3.21.0",
+    "rollup": "^3.29.5",
     "rollup-plugin-html-insert": "^1.0.7",
     "rollup-plugin-import-css": "^3.2.1",
     "rollup-plugin-polyfill-node": "^0.12.0",
@@ -36,7 +36,7 @@
     "i18next": "^23.2.2",
     "i18next-browser-languagedetector": "^7.0.2",
     "i18next-http-backend": "^2.2.1",
-    "jose": "^4.14.4",
+    "jose": "^4.15.5",
     "rfc4648": "^1.5.2"
   }
 }
